@@ -1,16 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="no">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Website</title>
-  
-
+  <title>Lukas James Bryant – Portefølje</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
 </head>
 <body>
-    <h1>hi</h1>
 
-  <script src="script.js"></script>
+  <!-- ============ NAVIGASJONEN (formen i hjørnet) ============ -->
+  <nav>
+    <a class="brand" href="#hjem">Lukas James Bryant<small>Portefølje</small></a>
+    <ul>
+      <li><a href="#om-meg">Om meg</a></li>
+      <li><a href="#prosjekter">Prosjekter</a></li>
+      <!-- ny knapp:  <li><a href="#kontakt">Kontakt</a></li> -->
+    </ul>
+  </nav>
+
+  <!-- ============ FORSIDEN (navnet ditt) ============ -->
+  <header id="hjem">
+    <h1 class="ljb">LUKAS JAMES BRYANT</h1>
+    <img src="portrait.jpg" alt="Lukas James Bryant" class="portrait">
+  </header>
+
+  <!-- ============ SEKSJONENE KNAPPENE SCROLLER TIL ============ -->
+  <main>
+    <section id="om-meg">
+      <h2>Om meg</h2>
+      <div class="glass">
+        <p>hvem ege og hva eg studerer og sant.</p>
+      </div>
+    </section>
+
+    <section id="prosjekter">
+      <h2>Prosjekter</h2>
+      <div class="glass">
+        <p>Prosjekt én  kort beskrivelse.<br>
+           Prosjekt to  kort beskrivelse.<br>
+           Prosjekt tre  kort beskrivelse.</p>
+      </div>
+    </section>
+  </main>
+
 </body>
 </html>
